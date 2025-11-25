@@ -1,0 +1,13 @@
+[
+  {
+    "id": "PR-001",
+    "titulo": "Mejora de sanidad del Lote 1",
+    "descripcion": "Vacunación y sensores.",
+    "loteId": "L-01",
+    "meta": 10000,
+    "recaudado": 4200,
+    "fechaInicio": "2025-10-01",
+    "fechaFin": "2026-01-31",
+    "estado": "En curso"
+  }
+]

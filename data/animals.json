@@ -1,0 +1,12 @@
+[
+  {
+    "id": "AN-0001",
+    "loteId": "L-01",
+    "raza": "Brown Swiss",
+    "sexo": "H",
+    "edadMeses": 26,
+    "pesoKg": 420,
+    "estadoSanitario": "Vacunado",
+    "ultControl": "2025-09-28"
+  }
+]
